@@ -3,14 +3,11 @@ A simple network topology, with examples of network attacks, including: ARP spoo
 
 
 To start the topology: 
-1. navigate inside the "topology-programs" folder (full path: /home/vboxuser/topology-programs
+1. navigate inside the "topology-programs" folder
 2. run "sudo python3 topo.py"
-3. launch any virtual shell through xterm
+3. launch any virtual shell through xterm (PCs are: h1, h2, attacker)
 
-To activate the Python virtual environment (necessary to run most of the Python scripts from the attacker shell):
-1. Navigate to /home/vboxuser
-2. Run "source python-venv/bin/activate
-3. Navigate back inside the "topology-programs" folder
+You need to run the attacker shell inside a python environment that has Scapy installed.
 
 Videoes showcasing the attacks (unlisted on YouTube):
 ARP spoofing: https://youtu.be/kv4OjhBNhmA
