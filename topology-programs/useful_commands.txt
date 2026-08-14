@@ -1,0 +1,8 @@
+
+
+--TO DO SYN FLOOD DOS--:
+Turn off syn cookies (makes it so the system needs to hold state as it waits for an ACK):
+sudo sysctl -w net.ipv4.tcp_syncookies=0
+
+Scale down the TCP backlog of a host, so DoS is possible with fewer packets. 
+sysctl -w net.ipv4.tcp_max_syn_backlog=8
